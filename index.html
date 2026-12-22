@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniVoice | Digital Suggestion Box</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <div class="logo-icon">U</div>
+        <div>
+            <h2>UniVoice</h2>
+            <small>DIGITAL SUGGESTION BOX</small>
+        </div>
+    </div>
+
+    <nav>
+        <button class="nav-link active" data-page="home">HOME</button>
+        <button class="nav-link" data-page="submit">SUBMIT FEEDBACK</button>
+        <button class="nav-link" data-page="suggestions">SUGGESTIONS</button>
+        <button class="nav-link" data-page="about">ABOUT</button>
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- HOME -->
+    <section class="page active" id="home">
+
+        <div class="hero">
+            <div class="hero-content">
+                <span class="tag">YOUR VOICE MATTERS</span>
+
+                <h1>Every Idea<br>
+                    <span>Counts!</span>
+                </h1>
+
+                <p>
+                    Welcome to UniVoice, your digital suggestion box.
+                    Share your ideas, concerns, and experiences to help
+                    make our university a better place for everyone.
+                </p>
+
+                <button class="primary-btn" data-go="submit">
+                    Share Your Feedback →
+                </button>
+
+                <div class="hero-note">
+                    <span>♡</span>
+                    Your opinion can make a difference.
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-circle">
+                    <div class="message-card">
+                        <div class="message-top">
+                            <span>✉</span>
+                            <span class="dots">•••</span>
+                        </div>
+                        <div class="message-line"></div>
+                        <div class="message-line short"></div>
+                        <div class="message-line"></div>
+                        <div class="message-heart">♡</div>
+                    </div>
+                    <div class="floating-icon icon-one">✦</div>
+                    <div class="floating-icon icon-two">♡</div>
+                    <div class="floating-icon icon-three">✉</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">✉</div>
+                <div>
+                    <h2 id="total-feedback">0</h2>
+                    <p>Total Feedback</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">💡</div>
+                <div>
+                    <h2 id="total-suggestions">0</h2>
+                    <p>Suggestions</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">♡</div>
+                <div>
+                    <h2 id="total-appreciations">0</h2>
+                    <p>Appreciations</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="home-bottom">
+
+            <div class="info-card">
+                <div class="info-icon">💬</div>
+                <h3>Share Your Thoughts</h3>
+                <p>
+                    Tell us what you think about your university
+                    experience. Every voice deserves to be heard.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🌱</div>
+                <h3>Create Positive Change</h3>
+                <p>
+                    Your feedback helps identify opportunities
+                    to improve campus life and student services.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🤝</div>
+                <h3>Build a Better Community</h3>
+                <p>
+                    Together, we can create a more welcoming,
+                    comfortable, and supportive campus.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUBMIT FEEDBACK -->
+    <section class="page" id="submit">
+
+        <div class="page-heading">
+            <span class="tag">WE WANT TO HEAR FROM YOU</span>
+            <h1>Submit Your Feedback</h1>
+            <p>
+                Share your suggestions, complaints, or appreciation
+                with our university community.
+            </p>
+        </div>
+
+        <div class="form-layout">
+
+            <div class="form-card">
+
+                <h2>Feedback Form</h2>
+                <p class="form-description">
+                    Please complete the form below.
+                </p>
+
+                <form id="feedback-form">
+
+                    <label for="student-name">Student Name (Optional)</label>
+                    <input
+                        type="text"
+                        id="student-name"
+                        placeholder="Enter your name"
+                    >
+
+                    <label for="category">Feedback Category</label>
+                    <select id="category" required>
+                        <option value="">Select a category</option>
+                        <option>Classrooms</option>
+                        <option>Library</option>
+                        <option>Cafeteria</option>
+                        <option>University Facilities</option>
+                        <option>Student Services</option>
+                        <option>Campus Cleanliness</option>
+                        <option>Others</option>
+                    </select>
+
+                    <label for="feedback-type">Feedback Type</label>
+                    <select id="feedback-type" required>
+                        <option value="">Select feedback type</option>
+                        <option>Suggestion</option>
+                        <option>Complaint</option>
+                        <option>Appreciation</option>
+                    </select>
+
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your feedback here..."
+                        required
+                    ></textarea>
+
+                    <label class="anonymous-option">
+                        <input type="checkbox" id="anonymous">
+                        <span>Submit anonymously</span>
+                    </label>
+
+                    <button type="submit" class="primary-btn submit-btn">
+                        Submit Feedback →
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="form-side">
+
+                <div class="side-card">
+                    <div class="side-icon">♡</div>
+                    <h3>Your Voice Matters</h3>
+                    <p>
+                        Your feedback is valuable. Whether you have
+                        an idea, concern, or appreciation, we want
+                        to hear from you.
+                    </p>
+                </div>
+
+                <div class="side-card pink-card">
+                    <div class="side-icon">🔒</div>
+                    <h3>Anonymous Option</h3>
+                    <p>
+                        You may choose to submit your feedback
+                        without including your name.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUGGESTIONS -->
+    <section class="page" id="suggestions">
+
+        <div class="page-heading">
+            <span class="tag">STUDENT VOICES</span>
+            <h1>Community Feedback</h1>
+            <p>
+                Explore the feedback submitted through UniVoice.
+            </p>
+        </div>
+
+        <div class="suggestion-overview">
+
+            <div class="overview-card">
+                <span>Total Submissions</span>
+                <h2 id="suggestion-total">0</h2>
+            </div>
+
+            <div class="overview-card">
+                <span>Suggestions</span>
+                <h2 id="suggestion-count">0</h2>
+            </div>
+
+            <div class="overview-card">
+                <span>Complaints</span>
+                <h2 id="complaint-count">0</h2>
+            </div>
+
+        </div>
+
+        <div class="suggestion-container">
+
+            <div class="suggestion-header">
+                <div>
+                    <h2>Recent Feedback</h2>
+                    <p>Latest messages from the community</p>
+                </div>
+
+                <button class="secondary-btn" data-go="submit">
+                    + Add Feedback
+                </button>
+            </div>
+
+            <div id="feedback-list">
+
+                <div class="empty-state">
+                    <div>💬</div>
+                    <h3>No feedback yet</h3>
+                    <p>Be the first to share your thoughts!</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="page" id="about">
+
+        <div class="page-heading">
+            <span class="tag">GET TO KNOW US</span>
+            <h1>About UniVoice</h1>
+            <p>Giving students a platform to express their ideas.</p>
+        </div>
+
+        <div class="about-layout">
+
+            <div class="about-card">
+
+                <div class="about-logo">U</div>
+
+                <h2>What is UniVoice?</h2>
+
+                <p>
+                    UniVoice is a Digital Suggestion Box designed
+                    to provide students with an easy and convenient
+                    way to share their thoughts, ideas, concerns,
+                    and experiences about university life.
+                </p>
+
+                <p>
+                    Through this platform, students can submit
+                    suggestions, complaints, and appreciations
+                    regarding different areas of the university.
+                </p>
+
+                <h3>Project Objectives</h3>
+
+                <ul>
+                    <li>Encourage students to express their opinions.</li>
+                    <li>Provide a convenient digital feedback platform.</li>
+                    <li>Identify areas that need improvement.</li>
+                    <li>Promote a better university community.</li>
+                </ul>
+
+                <div class="feature-list">
+                    <span>Student Friendly</span>
+                    <span>Easy to Use</span>
+                    <span>Digital Platform</span>
+                </div>
+
+            </div>
+
+
+            <div class="developer-card">
+
+                <span class="developer-label">PROJECT DEVELOPER</span>
+
+                <div class="developer-photo">
+                    <img src="diana.jpeg" alt="Diana Sarte">
+                </div>
+
+                <h2>Diana Sarte (沙真)</h2>
+
+                <p class="developer-role">Student Developer</p>
+
+                <div class="developer-details">
+
+                    <div>
+                        <small>STUDENT ID</small>
+                        <strong>s25101331</strong>
+                    </div>
+
+                    <div>
+                        <small>EMAIL ADDRESS</small>
+                        <strong>s25101331@stu.edu.tw</strong>
+                    </div>
+
+                    <div>
+                        <small>PROJECT</small>
+                        <strong>UniVoice – Digital Suggestion Box</strong>
+                    </div>
+
+                </div>
+
+                <div class="developer-footer">
+                    Designed with care for students ♡
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>© 2026 UniVoice | Digital Suggestion Box</p>
+    <p>Your Voice. Your Ideas. Your University. ♡</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
